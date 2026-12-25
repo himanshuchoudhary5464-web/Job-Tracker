@@ -1,5 +1,6 @@
 import app from "./src/app.js"
 import connectDb from "./src/config/db.js"
+const port =process.env.PORT || 3000
 
 
 connectDb()
@@ -8,6 +9,6 @@ connectDb()
 
 
 
-app.listen(3000,()=>{
-    console.log("app is listen at port 3000")
+app.listen(port,()=>{
+    console.log(`app is running at port${port}`)
 })
